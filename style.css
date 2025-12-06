@@ -1,0 +1,520 @@
+:root {
+    --primary-red: #D72A35; 
+    --secondary-red: #F5E0E2; 
+    --primary-yellow: #FFC107; 
+    --text-dark: #333;
+    --text-light: #fff;
+    --bg-light: #f9f9f9;
+    --bg-dark-header: #333; 
+    --frete-color: #007bff; 
+}
+
+/* ---------------------------------- */
+/* GERAL E BASE */
+/* ---------------------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: var(--bg-light);
+    max-width: 450px; 
+    margin: 0 auto;
+    border-left: 1px solid #ccc;
+    border-right: 1px solid #ccc;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ---------------------------------- */
+/* CABEÇALHO E LOGO (AGORA MAIOR) */
+/* ---------------------------------- */
+.top-navbar {
+    background-color: var(--bg-dark-header);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    height: 100px; /* ALTERADO: Altura maior para a logo */
+    position: sticky; 
+    top: 0;
+    z-index: 50;
+}
+
+.navbar-left, .navbar-right {
+    width: 25%; 
+    display: flex;
+    gap: 20px;
+}
+
+.navbar-left {
+    justify-content: flex-start;
+}
+
+.navbar-right {
+    justify-content: flex-end;
+}
+
+.navbar-center {
+    width: 50%;
+    text-align: center;
+}
+
+.navbar-logo {
+    height: 80px; /* ALTERADO: Logo maior */
+    width: 100%; 
+    max-width: 250px; 
+    object-fit: contain; 
+    display: inline-block;
+}
+
+.nav-icon {
+    color: var(--text-light);
+    font-size: 20px;
+}
+
+/* ANIMAÇÃO DA LOGO */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.09); }
+    100% { transform: scale(1); }
+}
+
+.animated {
+    animation: pulse 2s infinite ease-in-out;
+}
+
+/* BARRA DE BUSCA NO TOPO (AJUSTADA PARA NOVA ALTURA DO HEADER) */
+.search-bar-top {
+    background-color: var(--bg-light);
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    position: sticky; 
+    top: 100px; /* ALTERADO: Posicionada logo abaixo do novo header (100px) */
+    z-index: 49; 
+}
+
+.search-input {
+    flex-grow: 1;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    border-radius: 20px; 
+    font-size: 16px;
+    outline: none;
+    padding-left: 40px; 
+}
+
+.search-input::placeholder {
+    color: #999;
+}
+
+.search-icon-input {
+    position: absolute;
+    left: 25px; 
+    color: #999;
+    font-size: 18px;
+}
+
+
+/* ---------------------------------- */
+/* INFORMAÇÕES DO RESTAURANTE */
+/* ---------------------------------- */
+.app-header-simplified {
+    padding: 20px 15px 10px 15px; 
+    background-color: var(--bg-light);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.restaurant-info-simplified h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+    color: var(--text-dark);
+}
+
+.location, .delivery-time {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.rating-info {
+    font-size: 14px;
+    color: #666;
+    margin: 10px 0;
+}
+
+.star-icon {
+    color: var(--primary-yellow);
+    margin-right: 5px;
+}
+
+.offer-box {
+    border: 2px dashed var(--primary-red);
+    color: var(--primary-red);
+    padding: 8px;
+    text-align: center;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* ---------------------------------- */
+/* LISTA DE ITENS E CONTROLE DE QUANTIDADE */
+/* ---------------------------------- */
+.menu-list {
+    padding: 15px;
+}
+
+.menu-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #fff;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.item-image {
+    width: 500px;
+    height: 135px; 
+    border-radius: 10px;
+    margin-right: 0px;
+    overflow: hidden; 
+}
+
+.item-thumbnail {
+    width: 90%; 
+    height: 100%; 
+    object-fit: cover; 
+    display: block; 
+}
+
+
+.item-details {
+    flex-grow: 1;
+}
+
+.item-details h3 {
+    font-size: 16px;
+    margin-bottom: 2px;
+}
+
+.item-details p {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 5px; 
+}
+
+.price-value { 
+    font-weight: bold;
+    color: var(--primary-red);
+}
+
+.item-controls-wrapper {
+    min-width: 100px;
+    text-align: right;
+}
+
+.item-controls {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: transparent; 
+    border-radius: 5px;
+}
+
+.control-btn {
+    background: none;
+    border: none;
+    color: var(--text-light);
+    font-weight: bold;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.1s;
+}
+
+.control-btn.plus { 
+    background-color: var(--primary-red);
+    border-radius: 5px;
+    padding: 8px 10px;
+}
+
+.control-btn.minus {
+    background-color: #B52530; 
+    border-radius: 5px 0 0 5px;
+}
+
+/* CORREÇÃO APLICADA AQUI! */
+.item-quantity {
+    color: var(--text-dark); /* CORRIGIDO: Cor do texto alterada para preto (text-dark) */
+    padding: 0 10px;
+    font-weight: bold;
+    font-size: 14px;
+    display: inline-block; /* Garante que ele se comporte bem com o display: flex */
+}
+
+
+/* ---------------------------------- */
+/* BARRA DE CHECKOUT FIXA */
+/* ---------------------------------- */
+.checkout-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    max-width: 450px; 
+    margin: 0 auto;
+    background-color: var(--primary-red); 
+    color: var(--text-light);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.15);
+    z-index: 100;
+}
+
+.checkout-info {
+    font-weight: bold;
+    font-size: 16px;
+    color: var(--text-light);
+}
+
+.charges-text {
+    font-size: 11px;
+    font-weight: normal;
+    color: #f0f0f0;
+    margin-top: 2px;
+}
+
+.checkout-button {
+    background-color: var(--text-light);
+    color: var(--primary-red);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+/* ---------------------------------- */
+/* MODAL E FORMULÁRIO */
+/* ---------------------------------- */
+.modal {
+    position: fixed;
+    z-index: 101; 
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 400px;
+    position: relative;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+.close-btn {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 15px;
+}
+
+.modal h2 {
+    color: var(--primary-red);
+    border-bottom: 2px solid var(--secondary-red);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.delivery-options {
+    display: flex;
+    margin-bottom: 20px;
+    border: 1px solid var(--primary-red);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.option-btn {
+    flex-grow: 1;
+    padding: 10px;
+    background-color: var(--bg-light);
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.option-btn.selected {
+    background-color: var(--primary-red);
+    color: var(--text-light);
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.input-group input, .input-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* ESTILOS DE RETIRADA NO MODAL */
+#retiradaInfoGroup {
+    border: 1px dashed #6c757d;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.address-display {
+    font-weight: bold;
+    color: var(--text-dark);
+    margin-top: 5px;
+}
+
+.address-note {
+    font-size: 12px;
+    color: #999;
+    margin-top: 5px;
+}
+
+
+/* RESUMO E TOTAL */
+.summary-text {
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+#freteSummary {
+    color: var(--frete-color);
+    font-weight: bold;
+}
+
+.total-text {
+    font-size: 20px;
+    color: var(--primary-red);
+    margin: 15px 0;
+    border-top: 1px solid #ddd;
+    padding-top: 10px;
+}
+
+.final-order-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--primary-red);
+    color: var(--text-light);
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+/* ---------------------------------- */
+/* RODAPÉ E REDES SOCIAIS */
+/* ---------------------------------- */
+.footer-contact {
+    padding: 20px 15px;
+    text-align: center;
+    background-color: #fff;
+    border-top: 1px solid #eee;
+    margin-top: 20px;
+}
+
+.footer-contact h3 {
+    font-size: 16px;
+    color: var(--primary-red);
+    margin-bottom: 15px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.social-btn {
+    text-decoration: none;
+    color: var(--text-light);
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: opacity 0.2s;
+}
+
+.social-btn:hover {
+    opacity: 0.8;
+}
+
+.social-btn i {
+    margin-right: 5px;
+}
+
+.instagram {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+}
+
+.facebook {
+    background-color: #3b5998;
+}
+
+.contact-info {
+    text-align: left;
+    max-width: 300px;
+    margin: 0 auto;
+    font-size: 14px;
+    color: #666;
+}
+
+.contact-info p {
+    margin: 5px 0;
+}
+
+.contact-info i {
+    color: var(--primary-red);
+    width: 20px;
+    text-align: center;
+}

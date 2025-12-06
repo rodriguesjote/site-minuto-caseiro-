@@ -1,0 +1,12 @@
+{
+  "name": "cardapio-digital-estatico",
+  "version": "1.0.0",
+  "description": "Servidor para aplicação estática de cardápio no Square Cloud",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

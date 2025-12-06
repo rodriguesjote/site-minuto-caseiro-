@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio Digital - Minuto Caseiro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="top-navbar">
+        <div class="navbar-left">
+            <i class="fas fa-arrow-left nav-icon"></i>
+        </div>
+        <div class="navbar-center">
+            <img src="imagens/logo.png" alt="Logo Minuto Caseiro" class="navbar-logo animated">
+        </div>
+        <div class="navbar-right">
+            <i class="fas fa-shopping-cart nav-icon"></i>
+        </div>
+    </div>
+
+    <div class="search-bar-top">
+        <input type="text" id="searchInput" placeholder="Buscar pratos ou ingredientes..." class="search-input">
+        <i class="fas fa-search search-icon-input"></i>
+    </div>
+
+    <header class="app-header-simplified">
+        <div class="restaurant-info-simplified">
+            <h1>Minuto Caseiro</h1>
+            <p class="location">Ariquemes, RO</p>
+            <div class="rating-info">
+                <i class="fas fa-star star-icon"></i>
+                4.8 Avaliações • 90+
+            </div>
+            <p class="delivery-time">45 Minutos (Tempo de entrega)</p>
+            <div class="offer-box">
+                Delicias prontas para aquecer seu dia e saborear cada momento
+            </div>
+        </div>
+    </header>
+
+    <main class="menu-list">
+        
+        <div class="menu-item" data-id="1" data-price="35.00" data-name="Lasanha Bolonhesa Clássica">
+            <div class="item-image">
+                <img src="imagens/lasanhabolonesa.jpg" alt="Lasanha Bolonhesa Clássica" class="item-thumbnail">
+            </div>
+            <div class="item-details">
+                <h3>Lasanha Bolonhesa Clássica</h3>
+                <p>Deliciosas camadas de massa fresca, carne moída selecionada, molho suculento de tomate e queijo mussarela gratinado.</p>
+                <span class="price-value">R$ 35,00</span>
+            </div>
+            <div class="item-controls-wrapper">
+                <div class="item-controls" data-item-id="1">
+                    <button class="control-btn minus hidden"><i class="fas fa-minus"></i></button>
+                    <span class="item-quantity hidden">0</span>
+                    <button class="control-btn plus">ADICIONAR</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="menu-item" data-id="2" data-price="38.50" data-name="Lasanha de Frango com Catupiry">
+            <div class="item-image">
+                <img src="imagens/lasanhafrango.jpg" alt="Lasanha de Frango com Catupiry" class="item-thumbnail">
+            </div>
+            <div class="item-details">
+                <h3>Lasanha de Frango com Catupiry</h3>
+                <p>Frango desfiado temperado, cremoso Catupiry original, molho branco especial e cobertura de queijo. Uma explosão de sabor!</p>
+                <span class="price-value">R$ 38,50</span>
+            </div>
+            <div class="item-controls-wrapper">
+                <div class="item-controls" data-item-id="2">
+                    <button class="control-btn minus hidden"><i class="fas fa-minus"></i></button>
+                    <span class="item-quantity hidden">0</span>
+                    <button class="control-btn plus">ADICIONAR</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="menu-item" data-id="3" data-price="42.00" data-name="Lasanha de Costela com Barbecue">
+            <div class="item-image">
+                <img src="imagens/lasanhacostela.jpg" alt="Lasanha de Costela com Barbecue" class="item-thumbnail">
+            </div>
+            <div class="item-details">
+                <h3>Lasanha de Costela com Barbecue</h3>
+                <p>Costela desfiada e cozida lentamente, com um toque agridoce de molho barbecue caseiro, queijo e massa artesanal.</p>
+                <span class="price-value">R$ 42,00</span>
+            </div>
+            <div class="item-controls-wrapper">
+                <div class="item-controls" data-item-id="3">
+                    <button class="control-btn minus hidden"><i class="fas fa-minus"></i></button>
+                    <span class="item-quantity hidden">0</span>
+                    <button class="control-btn plus">ADICIONAR</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item" data-id="4" data-price="39.90" data-name="Escondidinho de Carne Seca">
+            <div class="item-image">
+                <img src="imagens/escondidinhodecarne.png" alt="Escondidinho de Carne Seca" class="item-thumbnail">
+            </div>
+            <div class="item-details">
+                <h3>Escondidinho de Carne Seca</h3>
+                <p>Purê cremoso de mandioca (aipim/macaxeira) coberto com carne seca desfiada e refogada na manteiga de garrafa, gratinado com queijo parmesão.</p>
+                <span class="price-value">R$ 39,90</span>
+            </div>
+            <div class="item-controls-wrapper">
+                <div class="item-controls" data-item-id="4">
+                    <button class="control-btn minus hidden"><i class="fas fa-minus"></i></button>
+                    <span class="item-quantity hidden">0</span>
+                    <button class="control-btn plus">ADICIONAR</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="menu-item" data-id="5" data-price="45.50" data-name="Lasanha de Carne Seca">
+            <div class="item-image">
+                <img src="imagens/lasanhadecarneseca.png" alt="Lasanha de Carne Seca" class="item-thumbnail">
+            </div>
+            <div class="item-details">
+                <h3>Lasanha de Carne Seca</h3>
+                <p>Massa fresca recheada com carne seca desfiada e refogada, molho branco especial, Catupiry e mussarela.</p>
+                <span class="price-value">R$ 45,50</span>
+            </div>
+            <div class="item-controls-wrapper">
+                <div class="item-controls" data-item-id="5">
+                    <button class="control-btn minus hidden"><i class="fas fa-minus"></i></button>
+                    <span class="item-quantity hidden">0</span>
+                    <button class="control-btn plus">ADICIONAR</button>
+                </div>
+            </div>
+        </div>
+        
+        <div style="height: 100px;"></div>
+    </main>
+    
+    <footer class="checkout-bar hidden">
+        <div class="checkout-info">
+            <span id="item-count">0 Itens</span> | <span id="total-price">R$ 0,00</span>
+            <p class="charges-text">Taxas adicionais podem ser aplicadas</p>
+        </div>
+        <button class="checkout-button">FINALIZAR PEDIDO</button>
+    </footer>
+
+    <div id="checkoutModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <h2>Opções de Pedido</h2>
+            
+            <div class="delivery-options">
+                <button id="btnDelivery" class="option-btn selected">Delivery</button>
+                <button id="btnRetirada" class="option-btn">Retirada no Local</button>
+            </div>
+
+            <form id="checkoutForm">
+                
+                <div class="input-group">
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" placeholder="(XX) XXXXX-XXXX" required>
+                </div>
+
+                <div class="input-group hidden" id="retiradaInfoGroup">
+                    <label>Endereço de Retirada:</label>
+                    <p id="enderecoRetiradaDisplay" class="address-display"></p> 
+                    <p class="address-note">Aguarde a confirmação por WhatsApp para evitar filas!</p>
+                </div>
+
+                <div id="deliveryFields" class="delivery-fields">
+                    <div class="input-group">
+                        <label for="endereco">Rua e Número:</label>
+                        <input type="text" id="endereco" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="bairro">Bairro:</label>
+                        <input type="text" id="bairro" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="complemento">Complemento (opcional):</label>
+                        <input type="text" id="complemento">
+                    </div>
+                </div>
+
+                <h3>Resumo e Pagamento</h3>
+                
+                <p class="summary-text">Subtotal: <span id="modalSubtotal">R$ 0,00</span></p>
+                <p class="summary-text" id="freteSummary">Taxa de Entrega: <span id="modalFrete">R$ 6,00</span></p>
+                <h3 class="total-text">Total a Pagar: <span id="modalTotal">R$ 0,00</span></h3>
+
+                <div class="input-group">
+                    <label for="pagamento">Forma de Pagamento:</label>
+                    <select id="pagamento" required>
+                        <option value="">Selecione...</option>
+                        <option value="pix">Pix</option>
+                        <option value="cartao">Cartão de Crédito/Débito</option>
+                        <option value="dinheiro">Dinheiro</option>
+                    </select>
+                </div>
+
+                <div id="cartaoGroup" class="input-group hidden">
+                    <label for="tipoCartao">Tipo de Cartão (crédito/débito):</label>
+                    <select id="tipoCartao">
+                        <option value="Credito">Crédito</option>
+                        <option value="Debito">Débito</option>
+                    </select>
+                </div>
+
+                <div id="trocoGroup" class="input-group hidden">
+                    <label for="troco">Precisa de Troco para quanto?</label>
+                    <input type="number" id="troco" placeholder="R$ 0,00">
+                </div>
+                
+                <button type="button" id="sendWhatsApp" class="final-order-btn">ENVIAR PEDIDO</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-contact">
+        <h3>Siga nossas redes e fique por dentro das promoções!</h3>
+        <div class="social-icons">
+            <a href="https://www.instagram.com/minutocaseiro364/" target="_blank" class="social-btn instagram">
+                <i class="fab fa-instagram"></i> Instagram
+            </a>
+            <a href="https://www.facebook.com/seuperfil" target="_blank" class="social-btn facebook">
+                <i class="fab fa-facebook-f"></i> Facebook
+            </a>
+        </div>
+        
+        <div class="contact-info">
+            <p><i class="fas fa-phone-alt"></i> Telefone: (69) 99399-4727</p>
+            <p><i class="fas fa-envelope"></i> Email: contato@minutocaseiro.com</p>
+        </div>
+    </div> 
+    
+    <div style="height: 20px;"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
